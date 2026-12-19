@@ -1,0 +1,23 @@
+CampGigs · Project overview
+
+CampGigs is a group Design Thinking project for a student freelance
+marketplace. It connects students looking for paid gigs with clients
+who need their skills.
+
+My Contribution
+As part of the CampGigs team, I contributed to the initial logo
+ideation and frontend development. I helped explore visual concepts
+for the brand and worked on translating design ideas into functional
+web interfaces. The project allowed me to explore the relationship
+between branding, user experience and frontend development while
+collaborating with a team.
+
+What to explore
+Search and filter gigs, open a project brief and browse student
+portfolios. The university demo uses fictional listings and profiles.
+
+Website
+https://campgigs.vercel.app/
+
+Portfolio contact
+Vaibhav Mishra · vaibhavmishra.2927@gmail.com

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampGigs | SideQuest</title>
+  <meta name="description" content="Vaibhav Mishra’s case study on CampGigs, a group Design Thinking project, and his contributions to logo ideation and frontend development.">
+  <link rel="stylesheet" href="brand/sidequest.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <script src="js/script.js"></script>
+</head>
+<body class="portfolio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top" tabindex="-1">
+    <div class="container header-layout">
+      <a class="sq-brand" href="index.html" aria-label="SideQuest home">
+        <img class="sq-dark" src="assets/logo/mark-on-dark.svg" alt="">
+        <img class="sq-light" src="assets/logo/mark-on-light.svg" alt="">
+        <span>SideQuest</span>
+      </a>
+
+      <button class="header-button theme-toggle" id="theme-toggle" type="button" aria-pressed="false" title="Light mode" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+        <span>Light mode</span>
+      </button>
+      <button class="header-button menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav portfolio-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" aria-current="location">Projects</a></li>
+          <li><a href="beyond-class.html">Beyond Class</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container campgigs-case" aria-labelledby="campgigs-title">
+      <a class="button button-secondary" href="projects.html">← Back to Projects</a>
+      <div class="campgigs-brand campgigs-showcase">
+        <div class="campgigs-copy">
+          <p class="micro-label">Project 01 · Design Thinking group project</p>
+          <h1 class="campgigs-logo" id="campgigs-title"><img src="assets/projects/campgigs/brand/logo-horizontal-dark.svg" width="468" height="108" alt="CampGigs"></h1>
+          <p class="campgigs-tagline">Your Skills. Your Hustle. Your Earnings.</p>
+          <p>CampGigs connects college students looking for paid freelance work with businesses, startups, clubs and individuals who need their skills.</p>
+          <div class="campgigs-actions">
+            <a class="button campgigs-primary" href="https://campgigs.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Website <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="button campgigs-secondary" href="#campgigs-screenshots">See screenshots</a>
+          </div>
+        </div>
+        <figure class="campgigs-frame">
+          <figcaption>CampGigs homepage</figcaption>
+          <img src="assets/projects/campgigs/screenshots/home-desktop.png" width="1440" height="900" alt="The CampGigs homepage showing gig and talent links next to its assembled 3×3 cube" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="container case-body" aria-label="CampGigs case study">
+      <div class="case-row">
+        <h2>The problem</h2>
+        <p>College students need a way to find paid work that fits their skills and schedules. A client with a small, clearly scoped project needs a way to discover student talent.</p>
+      </div>
+      <div class="case-row">
+        <h2>The proposal</h2>
+        <p>CampGigs gives students a place to search and save gigs, read the brief and see what the client expects. A separate talent directory lets clients explore student skills and portfolios.</p>
+      </div>
+      <div class="case-row">
+        <h2>Design Thinking</h2>
+        <div>
+          <p>The university Design Thinking project addresses two questions. What would help a student judge a gig before applying? What would help a client judge whether a student could do the work?</p>
+          <p>The prototype answers those questions with briefs that show skills, budgets and deliverables, and profiles that show skills alongside portfolio examples.</p>
+        </div>
+      </div>
+      <section class="case-row" aria-labelledby="campgigs-contribution-title">
+        <h2 id="campgigs-contribution-title">My Contribution</h2>
+        <p>As part of the CampGigs team, I contributed to the initial logo ideation and frontend development. I helped explore visual concepts for the brand and worked on translating design ideas into functional web interfaces. The project allowed me to explore the relationship between branding, user experience and frontend development while collaborating with a team.</p>
+      </section>
+      <div class="case-row">
+        <h2>Implemented features</h2>
+        <div>
+          <ul class="campgigs-feature-list">
+            <li>Gig search and filtering by category, budget and work mode.</li>
+            <li>Gig detail pages with a brief, deliverables and requirements, plus a saved-gig control.</li>
+            <li>A searchable talent directory with individual student profiles and portfolios.</li>
+            <li>Dark and light themes, responsive layouts and a reduced-motion cube state.</li>
+          </ul>
+          <p>The hosted app also includes account flows and role-based workspaces. The university demo uses fictional examples and simulated payments.</p>
+        </div>
+      </div>
+      <div class="case-row">
+        <h2>Technologies</h2>
+        <p>Next.js and React render the marketplace. TypeScript models listings and profiles, Tailwind CSS and scoped styles shape the interface, and CSS animates the SVG cube. Supabase supports hosted authentication and marketplace data.</p>
+      </div>
+
+      <section class="campgigs-brand campgigs-identity" aria-labelledby="campgigs-identity-title">
+        <div class="campgigs-identity-copy">
+          <p class="micro-label">The After Hours identity</p>
+          <h2 id="campgigs-identity-title">The missing piece.</h2>
+          <p>The Tangerine square in the wordmark stands for the opportunity that connects a student’s skills to a client’s brief. On the homepage, an orange cubie drops into the open slot of a 3×3 cube to make that connection visible.</p>
+          <div class="campgigs-signature" role="img" aria-label="Original CampGigs symbol and wordmark">
+            <img src="assets/projects/campgigs/brand/symbol-dark.svg" width="100" height="100" alt="">
+            <img src="assets/projects/campgigs/brand/wordmark-dark.svg" width="382" height="96" alt="">
+          </div>
+        </div>
+        <figure class="campgigs-cube">
+          <img src="assets/projects/campgigs/brand/hero-cube.png" width="514" height="480" alt="The original CampGigs cube artwork, assembled on the homepage’s grid" loading="lazy">
+          <figcaption>The assembled cube from the CampGigs homepage</figcaption>
+        </figure>
+      </section>
+
+      <div class="case-row">
+        <h2>Learning outcomes</h2>
+        <p>Separate entry points let students start with gigs and clients start with talent. Fictional listings let visitors explore the interface without exposing participant data. The cube’s settled state preserves the idea when a visitor prefers reduced motion.</p>
+      </div>
+
+      <section class="gallery-section" id="campgigs-screenshots" aria-labelledby="campgigs-gallery-title">
+        <h2 id="campgigs-gallery-title">In the browser</h2>
+        <p class="campgigs-gallery-note">Captured from the CampGigs university demo using fictional listings and profiles.</p>
+        <div class="campgigs-gallery" id="screenshot-gallery">
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/home-desktop.png">
+            <img src="assets/projects/campgigs/screenshots/home-desktop.png" width="1440" height="900" alt="Dark CampGigs homepage with the orange cube fully assembled" loading="lazy">
+          </a>
+          <figcaption>Desktop homepage</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/home-cube-in-motion.png">
+            <img src="assets/projects/campgigs/screenshots/home-cube-in-motion.png" width="1440" height="900" alt="The orange cubie suspended above its opening during the original animation" loading="lazy">
+          </a>
+          <figcaption>Cube in motion</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/gigs.png">
+            <img src="assets/projects/campgigs/screenshots/gigs.png" width="1440" height="900" alt="Find Gigs page with search filters and fictional freelance listings" loading="lazy">
+          </a>
+          <figcaption>Gig marketplace</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/gig-detail.png">
+            <img src="assets/projects/campgigs/screenshots/gig-detail.png" width="1440" height="900" alt="Fictional campus festival poster brief with required skills, deliverables and budget" loading="lazy">
+          </a>
+          <figcaption>Individual gig</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/talent.png">
+            <img src="assets/projects/campgigs/screenshots/talent.png" width="1440" height="900" alt="Student marketplace with fictional profiles and a skill filter" loading="lazy">
+          </a>
+          <figcaption>Student talent</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/how-it-works.png">
+            <img src="assets/projects/campgigs/screenshots/how-it-works.png" width="1440" height="900" alt="CampGigs steps for students and clients from brief to finished work" loading="lazy">
+          </a>
+          <figcaption>How it works</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/about.png">
+            <img src="assets/projects/campgigs/screenshots/about.png" width="1440" height="900" alt="CampGigs story with the illustration of the missing Tangerine piece" loading="lazy">
+          </a>
+          <figcaption>About CampGigs</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/home-mobile.png">
+            <img src="assets/projects/campgigs/screenshots/home-mobile.png" width="390" height="844" alt="Dark CampGigs homepage and navigation on a narrow phone screen" loading="lazy">
+          </a>
+          <figcaption>Mobile homepage</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/projects/campgigs/screenshots/home-light.png">
+            <img src="assets/projects/campgigs/screenshots/home-light.png" width="1440" height="900" alt="Warm Paper CampGigs homepage with the fully assembled cube" loading="lazy">
+          </a>
+          <figcaption>Light homepage</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <div class="case-links">
+        <a class="text-link" href="assets/downloads/campgigs-overview.txt" download>Project overview (.txt)</a>
+        <a class="text-link" href="sidequest.html">Next project · SideQuest</a>
+      </div>
+    </section>
+
+    <dialog class="image-dialog campgigs-image-dialog" id="image-dialog" aria-label="CampGigs screenshot viewer">
+      <form method="dialog">
+        <button class="header-button dialog-close" type="submit" autofocus>Close image</button>
+      </form>
+      <figure id="expanded-figure">
+        <figcaption id="image-caption" aria-live="polite"></figcaption>
+      </figure>
+      <div class="gallery-controls" role="group" aria-label="Gallery navigation">
+        <button class="header-button" id="image-previous" type="button">Previous</button>
+        <span id="image-position"></span>
+        <button class="header-button" id="image-next" type="button">Next</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div>
+        <p class="footer-name">Vaibhav Mishra</p>
+        <a class="text-link" href="mailto:vaibhavmishra.2927@gmail.com">vaibhavmishra.2927@gmail.com</a>
+      </div>
+      <div class="footer-actions">
+        <a class="text-link" href="https://www.instagram.com/vaibhav__mishra._/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="text-link" href="https://github.com/Vaibhavmishra29" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="text-link" href="https://www.linkedin.com/in/vaibhav-mishra-052348457" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* SideQuest v1.0 • use data-theme="light" on <html> for light mode. */
+:root {
+  --electric: #2438F5;
+  --midnight: #171A30;
+  --ivory: #F4F2E9;
+  --periwinkle: #C5CCFF;
+  --slate: #9198B7;
+  --page: var(--midnight);
+  --ink: var(--ivory);
+  --link: var(--periwinkle);
+  --button: var(--electric);
+  --button-text: var(--ivory);
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --page: var(--ivory);
+  --ink: var(--midnight);
+  --link: var(--electric);
+  color-scheme: light;
+}
+.sq-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .175em;
+  color: var(--ink);
+  text-decoration: none;
+  font: 800 var(--brand-size, 32px)/1 Arial, sans-serif;
+  white-space: nowrap;
+  text-transform: none;
+}
+.sq-brand img { width: 1.083333em; height: 1.083333em; display: block; }
+.sq-brand .sq-light, [data-theme="light"] .sq-brand .sq-dark { display: none; }
+[data-theme="light"] .sq-brand .sq-light { display: block; }
+.sq-brand span {
+  letter-spacing: -.078em;
+  padding-right: .078em;
+  -webkit-text-stroke: .018em;
+}
